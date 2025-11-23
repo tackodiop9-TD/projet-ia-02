@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de Produits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+            </div>
+            <div class="brand-name">
+                <h1>shop by TACKO</h1>
+            </div>
+        </div>
+        <nav class="header-nav">
+            <button class="nav-btn contact-btn">Me contacter</button>
+            <button class="nav-btn cart-btn">
+                <i class="fas fa-shopping-cart"></i> Mon panier
+            </button>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+        </nav>
+    </header>
+
+    <div class="filter-search-section">
+        <div class="rayon-dropdown">
+            <button class="rayon-btn" id="rayonBtn">
+                <i class="fas fa-list"></i> Rayon
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="dropdown-menu" id="dropdownMenu">
+                <a href="#" class="dropdown-item">Rayon équipement</a>
+                <a href="#" class="dropdown-item">Rayon chaussure</a>
+                <a href="#" class="dropdown-item">Rayon ensemble</a>
+            </div>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Rechercher un produit..." id="searchInput">
+            <button class="search-btn" id="searchBtn" aria-label="Rechercher">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="products-container">
+        <section class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chaussures de sport">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Chaussures de Sport</h3>
+                <p class="product-price">15 493 FCFA</p>
+                <p class="product-description">Des chaussures confortables et stylées pour vos activités sportives. Conçues avec des matériaux de haute qualité.</p>
+                <button class="add-to-cart">Ajouter au panier</button>
+            </div>
+        </section>
+
+        <section class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Casque audio">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Casque Audio Premium</h3>
+                <p class="product-price">85 143 FCFA</p>
+                <p class="product-description">Profitez d'une expérience audio immersive avec notre casque haut de gamme. Réduction de bruit active incluse.</p>
+                <button class="add-to-cart">Ajouter au panier</button>
+            </div>
+        </section>
+
+        <section class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Montre intelligente">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Montre Intelligente</h3>
+                <p class="product-price">45 093 FCFA</p>
+                <p class="product-description">Suivez votre activité physique, recevez des notifications et plus encore avec cette montre élégante et connectée.</p>
+                <button class="add-to-cart">Ajouter au panier</button>
+            </div>
+        </section>
+
+        <section class="product-card">
+            <div class="product-image">
+                <img src="sac de sport.jpg" alt="Sac de sprt">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Sac de Sport</h3>
+                <p class="product-price">25 393 FCFA</p>
+                <p class="product-description">Sac spacieux et résistant, idéal pour transporter vos affaires de sport. Plusieurs compartiments et poches latérales pour une organisation optimale.</p>
+                <button class="add-to-cart">Ajouter au panier</button>
+            </div>
+        </section>
+
+        <section class="product-card">
+            <div class="product-image">
+                <img src="casque blutetoof.jpg" alt="Casque audio" width="100%" height="30%">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Casque audio</h3>
+                <p class="product-price">13 093 FCFA</p>
+                <p class="product-description">Casque audio MP3 avec connexion filaire, offrant un son clair et puissant. Légèrement rembourré pour un confort optimal lors de vos longues sessions d'écoute.</p>
+                <button class="add-to-cart">Ajouter au panier</button>
+            </div>
+        </section>
+
+        <section class="product-card">
+            <div class="product-image">
+                <img src="ensemble de sport.jpg" alt="Tenue de sport">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">Tenue de Sport</h3>
+                <p class="product-price">29 093 FCFA</p>
+                <p class="product-description">Ensemble complet de sport composé d'un t-shirt respirant et d'un short confortable. Matériaux techniques pour une performance optimale pendant l'effort.</p>
+                <button class="add-to-cart">Ajouter au panier</button>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-contact">
+                    <div class="footer-email">
+                        <a href="mailto:tackodiop9@gmail.com">
+                            <i class="fas fa-envelope"></i> tackodiop9@gmail.com
+                        </a>
+                    </div>
+                    <div class="footer-phone">
+                        <a href="tel:+221776181035">
+                            <i class="fas fa-phone"></i> 77 618 10 35
+                        </a>
+                    </div>
+                    <div class="footer-phone">
+                        <a href="tel:+221338343734">
+                            <i class="fas fa-phone"></i> 33 834 37 34
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-right">
+                <div class="social-media">
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="social-icon tiktok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.snapchat.com" target="_blank" rel="noopener noreferrer" aria-label="Snapchat" class="social-icon snapchat">
+                        <i class="fab fa-snapchat"></i>
+                    </a>
+                </div>
+                <div class="footer-address">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Dieupeul rue 2331/B à côté de l'école privée SALDIA</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-about">
+            <h3>À propos de nous</h3>
+            <p>Nous sommes une boutique en ligne spécialisée dans la vente de produits de sport et d'équipements technologiques. Notre mission est de vous offrir des articles de qualité à des prix compétitifs pour accompagner votre mode de vie actif et connecté.</p>
+        </div>
+        <p class="footer-copyright">&copy; 2023 Ma Boutique. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
